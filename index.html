@@ -1,0 +1,747 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <style>
+        html, body { height: 100%; margin: 0; }
+        body { font-family: 'Segoe UI', sans-serif; background: #f9f9f9; display: flex; flex-direction: column; }
+
+        /* الهيدر المطور للتوسيط المطلق */
+        .header {
+            display: grid;
+            grid-template-columns: 1fr auto 1fr; /* ثلاث أعمدة: يسار، منتصف، يمين */
+            align-items: center;
+            padding: 15px 20px;
+            background: #fff;
+            border-bottom: 2px solid #eee;
+            gap: 10px;
+        }
+
+        .logo-left { text-align: left; }
+        .logo-right { text-align: right; }
+        
+        .header img { 
+            max-width: 80px; 
+            width: 100%; 
+            height: auto; 
+            object-fit: contain;
+        }
+
+        .company-info { 
+            text-align: center;
+            padding: 0 10px;
+        }
+
+        .company-info h1 {
+            margin: 0;
+            font-size: 20px; /* حجم مناسب للموبايل والكمبيوتر */
+            font-weight: 800;
+            background: linear-gradient(to right, #2c3e50, #7f8c8d, #2c3e50);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            line-height: 1.2;
+        }
+
+        .company-info h4 { margin: 3px 0; font-size: 10px; color: #d35400; letter-spacing: 1px; }
+        .company-info p { margin: 5px 0 0; font-size: 12px; color: #444; font-weight: 600; white-space: nowrap; }
+
+        .content-wrapper { flex: 1 0 auto; padding: 20px 10px; }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr); /* منتجين في كل سطر بشكل ثابت للموبايل */
+            gap: 15px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        /* للشاشات الأكبر من الموبايل (مثل التابلت والكمبيوتر) */
+        @media (min-width: 768px) {
+            .grid { grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); }
+            .company-info h1 { font-size: 28px; }
+            .header img { max-width: 110px; }
+        }
+
+        .product-card {
+            background: #fff;
+            border: 1px solid #eee;
+            border-radius: 10px;
+            text-align: center;
+            padding: 12px;
+        }
+
+        .product-card img { width: 30%; aspect-ratio: 1/1; object-fit: contain; }
+        .product-card h3 { font-size: 13px; margin: 10px 0 3px; color: #222; text-transform: uppercase; }
+        .product-card p { font-size: 10px; color: #777; margin: 0; font-weight: bold; }
+
+        footer { background: #fff; padding: 15px; text-align: center; color: #888; font-size: 11px; border-top: 1px solid #eee; margin-top: auto; }
+    </style>
+</head>
+<body>
+
+    <header class="header">
+        <div class="logo-left">
+            <img src="logo1.png" alt="Logo 1">
+        </div>
+        
+        <div class="company-info">
+            <h1>HMB ALUMINIUM EXPERT</h1>
+            <h4>Where Quality Meets Excellence</h4>
+            <p>+231887477000 | +231770477000</p>
+        </div>
+
+        <div class="logo-right">
+            <img src="logo2.png" alt="Logo 2">
+        </div>
+    </header>
+
+    
+
+    
+
+</body>
+</html>
+
+
+    <div class="grid">
+        <div class="product-card">
+            <img src="Picture1.jpg" alt="jumb 2000">
+            <h3>jumb 2000</h3>
+            <p>CODE : 4747</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture2.jpg" alt="TRACK 2000">
+            <h3>TRACK 2000</h3>
+            <p>CODE : 4748</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture3.jpg" alt="LOCK SIDE 2000">
+            <h3>LOCK SIDE 2000</h3>
+            <p>CODE : 4736</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture4.jpg" alt="INTERLOCK 2000">
+            <h3>INTERLOCK 2000</h3>
+            <p>CODE : 4738</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture5.jpg" alt="VENT 2000">
+            <h3>VENT 2000</h3>
+            <p>CODE : 4739</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture6.jpg" alt="SCREEN PANEL 2000">
+            <h3>SCREEN PANEL 2000</h3>
+            <p>CODE : 4707</p>
+        </div>
+
+        <div class="product-card">
+            <img src="Picture7.jpg" alt="U 2000">
+            <h3>U 2000</h3>
+            <p>CODE : 4701</p>
+        </div>
+
+    <div class="product-card">
+    <img src="Picture8.jpg" alt="TUBE 4*2">
+    <h3>TUBE 4*2</h3>
+    <p>CODE : 231</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture9.jpg" alt="GLASS TOP">
+    <h3>GLASS TOP</h3>
+    <p>CODE : 906</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture10.jpg" alt="GLASS TRACK">
+    <h3>GLASS TRACK</h3>
+    <p>CODE : 984</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture11.jpg" alt="GLASS VENT">
+    <h3>GLASS VENT</h3>
+    <p>CODE : 989</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture12.jpg" alt="ZINA PANEL">
+    <h3>ZINA PANEL</h3>
+    <p>CODE : 1078</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture13.jpg" alt="ALYA PANEL">
+    <h3>ALYA PANEL</h3>
+    <p>CODE : 1789</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture14.jpg" alt="T-DIVIDER 7.5">
+    <h3>T-DIVIDER 7.5</h3>
+    <p>CODE : 1814</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture15.jpg" alt="BARACLOSE 7.5">
+    <h3>BARACLOSE 7.5</h3>
+    <p>CODE : 1842</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture16.jpg" alt="F GLASS">
+    <h3>F GLASS</h3>
+    <p>CODE : 1863</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture17.jpg" alt="DOOR PANEL 7.5">
+    <h3>DOOR PANEL 7.5</h3>
+    <p>CODE : 1878</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture18.jpg" alt="DOOR FRAME 7.5">
+    <h3>DOOR FRAME 7.5</h3>
+    <p>CODE : 1888</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture19.jpg" alt="BARACLOSE 2014">
+    <h3>BARACLOSE 2014</h3>
+    <p>CODE : 2014</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture20.jpg" alt="BARACLOSE 2013">
+    <h3>BARACLOSE 2013</h3>
+    <p>CODE : 2013</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture21.jpg" alt="LOCK SIDE 7.5">
+    <h3>LOCK SIDE 7.5</h3>
+    <p>CODE : 2020</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture22.jpg" alt="INTERLOCK 7.5">
+    <h3>INTERLOCK 7.5</h3>
+    <p>CODE : 2022</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture23.jpg" alt="VENT 7.5">
+    <h3>VENT 7.5</h3>
+    <p>CODE : 2030</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture24.jpg" alt="SCREEN PANEL 7.5">
+    <h3>SCREEN PANEL 7.5</h3>
+    <p>CODE : 2011</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture25.jpg" alt="DIVIDER 7.5">
+    <h3>DIVIDER 7.5</h3>
+    <p>CODE : 2047</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture26.jpg" alt="TUBE 4*2 WITH LIP">
+    <h3>TUBE 4*2 WITH LIP</h3>
+    <p>CODE : 2587</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture27.jpg" alt="DRAWER SIDE">
+    <h3>DRAWER SIDE</h3>
+    <p>CODE : 2588</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture28.jpg" alt="KITCHEN SHELF">
+    <h3>KITCHEN SHELF</h3>
+    <p>CODE : 29590</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture29.jpg" alt="TUBE 10*2">
+    <h3>TUBE 10*2</h3>
+    <p>CODE : 2593</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture30.jpg" alt="HAND RAIL 8*5">
+    <h3>HAND RAIL 8*5</h3>
+    <p>CODE : 4359</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture31.jpg" alt="DOOR PANEL 2000 SMALL">
+    <h3>DOOR PANEL 2000 SMALL</h3>
+    <p>CODE : 4732</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture32.jpg" alt="DOOR PANEL 2000 OPEN">
+    <h3>DOOR PANEL 2000 OPEN</h3>
+    <p>CODE : 4733</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture33.jpg" alt="INTER LOCK HINCHES 2000">
+    <h3>INTER LOCK HINCHES 2000</h3>
+    <p>CODE : 5026</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture34.jpg" alt="T-DIVIDER 2000">
+    <h3>T-DIVIDER 2000</h3>
+    <p>CODE : 5500</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture35.jpg" alt="DOOR FRAME 2000 WITHOUT LIP">
+    <h3>DOOR FRAME 2000 WITHOUT LIP</h3>
+    <p>CODE : 5511</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture36.jpg" alt="DOOR FRAME 2000 WITH LIP">
+    <h3>DOOR FRAME 2000 WITH LIP</h3>
+    <p>CODE : 5521</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture37.jpg" alt="BARACLOSE 2000 DOUBLE">
+    <h3>BARACLOSE 2000 DOUBLE</h3>
+    <p>CODE : 5542</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture38.jpg" alt="BARACLOSE 2000 SINGLE">
+    <h3>BARACLOSE 2000 SINGLE</h3>
+    <p>CODE : 5543</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture39.jpg" alt="F FIBER">
+    <h3>F FIBER</h3>
+    <p>CODE : 10996</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture40.jpg" alt="TUBE 4*10">
+    <h3>TUBE 4*10</h3>
+    <p>CODE : 12240</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture41.jpg" alt="OVAL">
+    <h3>OVAL</h3>
+    <p>CODE : 13261</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture42.jpg" alt="TUBE 3*3 ROUND">
+    <h3>TUBE 3*3 ROUND</h3>
+    <p>CODE : 13264</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture43.jpg" alt="TUBE 3*3">
+    <h3>TUBE 3*3</h3>
+    <p>CODE : 13280</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture44.jpg" alt="TUBE 4*8">
+    <h3>TUBE 4*8</h3>
+    <p>CODE : 13285</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture45.jpg" alt="TUBE 4*4">
+    <h3>TUBE 4*4</h3>
+    <p>CODE : 13298</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture46.jpg" alt="TUBE 4*4 ROUND">
+    <h3>TUBE 4*4 ROUND</h3>
+    <p>CODE : 13299</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture47.jpg" alt="T-DIVIDER BIG">
+    <h3>T-DIVIDER BIG</h3>
+    <p>CODE : 1814XL</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture48.jpg" alt="DIVIDER 7.5">
+    <h3>DIVIDER 7.5</h3>
+    <p>CODE : 2031</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture49.jpg" alt="DIVIDER THIN 7.5">
+    <h3>DIVIDER THIN 7.5</h3>
+    <p>CODE : 2031XL</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture50.jpg" alt="RIAL LOCKSIDE SMALL">
+    <h3>RIAL LOCKSIDE SMALL</h3>
+    <p>CODE : 2084</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture51.jpg" alt="JUMB 9.5">
+    <h3>JUMB 9.5</h3>
+    <p>CODE : 4020</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture52.jpg" alt="TRACK 9.5">
+    <h3>TRACK 9.5</h3>
+    <p>CODE : 4021</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture53.jpg" alt="JUMB 2000 3 LINE">
+    <h3>JUMB 2000 3 LINE</h3>
+    <p>CODE : 4150</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture54.jpg" alt="TRACK 2000 3 LINE">
+    <h3>TRACK 2000 3 LINE</h3>
+    <p>CODE : 4151</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture55.jpg" alt="VENT DRABZEEN">
+    <h3>VENT DRABZEEN</h3>
+    <p>CODE : 4360</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture56.jpg" alt="DOOR PANEL 2000 CLOSE">
+    <h3>DOOR PANEL 2000 CLOSE</h3>
+    <p>CODE : 4733M</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture57.jpg" alt="PAND TRACK 2000">
+    <h3>PAND TRACK 2000</h3>
+    <p>CODE : 4752</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture58.jpg" alt="FIXED JUMB 2000">
+    <h3>FIXED JUMB 2000</h3>
+    <p>CODE : 4753</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture59.jpg" alt="MAP PANEL">
+    <h3>MAP PANEL</h3>
+    <p>CODE : 5533</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture60.jpg" alt="LOVER">
+    <h3>LOVER</h3>
+    <p>CODE : 711</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture61.jpg" alt="SHOWER PANEL">
+    <h3>SHOWER PANEL</h3>
+    <p>CODE : BD</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture62.jpg" alt="SHOWER TRACK">
+    <h3>SHOWER TRACK</h3>
+    <p>CODE : BS</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture63.jpg" alt="SHOWER TRACK 2 LINE">
+    <h3>SHOWER TRACK 2 LINE</h3>
+    <p>CODE : BS2</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture64.jpg" alt="DUOBLE PANEL">
+    <h3>DUOBLE PANEL</h3>
+    <p>CODE : DRD</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture65.jpg" alt="KITCHEN CROWN">
+    <h3>KITCHEN CROWN</h3>
+    <p>CODE : TJV</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture66.jpg" alt="SHELF 2.5*2.5 WITH LIP">
+    <h3>SHELF 2.5*2.5 WITH LIP</h3>
+    <p>CODE : 212</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture67.jpg" alt="TUBE 2.5*2.5">
+    <h3>TUBE 2.5*2.5</h3>
+    <p>CODE : 213</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture68.jpg" alt="ROUND KITCHEN PANEL">
+    <h3>ROUND KITCHEN PANEL</h3>
+    <p>CODE : DRMK</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture69.jpg" alt="LOCKSIDE 2000 DOUBLE">
+    <h3>LOCKSIDE 2000 DOUBLE</h3>
+    <p>CODE : 4740</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture70.jpg" alt="INTERLOCK 2000 DOUBLE">
+    <h3>INTERLOCK 2000 DOUBLE</h3>
+    <p>CODE : 4742</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture71.jpg" alt="VENT 2000 DOUBLE">
+    <h3>VENT 2000 DOUBLE</h3>
+    <p>CODE : 4743</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture72.jpg" alt="DIVIDER THIN 7.5">
+    <h3>DIVIDER THIN 7.5</h3>
+    <p>CODE : 2032</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture73.jpg" alt="T-DIVIDER 2000 THIK WITH SCREW">
+    <h3>T-DIVIDER 2000 THIK WITH SCREW</h3>
+    <p>CODE : 5513</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture74.jpg" alt="TUBE 10*10">
+    <h3>TUBE 10*10</h3>
+    <p>CODE : 12256</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture75.jpg" alt="H 2000">
+    <h3>H 2000</h3>
+    <p>CODE : 4708</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture76.jpg" alt="VENT FOR DOOR 2000">
+    <h3>VENT FOR DOOR 2000</h3>
+    <p>CODE : 5534</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture77.jpg" alt="ANGLE 3*3">
+    <h3>ANGLE 3*3</h3>
+    <p>CODE : 128</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture78.jpg" alt="ANGLE BAR 3.7">
+    <h3>ANGLE BAR 3.7</h3>
+    <p>CODE : SA3.7</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture79.jpg" alt="DOUBLE PANEL 6MM">
+    <h3>DOUBLE PANEL 6MM</h3>
+    <p>CODE : DRD6</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture80.jpg" alt="CROWN RAIL CLOSED">
+    <h3>CROWN RAIL CLOSED</h3>
+    <p>CODE : 741</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture81.jpg" alt="COVER FOR CURTIN WALL">
+    <h3>COVER FOR CURTIN WALL</h3>
+    <p>CODE : 3177</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture82.jpg" alt="CLIPS FOR CURTIN WALL">
+    <h3>CLIPS FOR CURTIN WALL</h3>
+    <p>CODE : 5555</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture83.jpg" alt="TUBE CURTIN WALL 5*12.6">
+    <h3>TUBE CURTIN WALL 5*12.6</h3>
+    <p>CODE : 5591</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture84.jpg" alt="TUBE CURTIN WALL 5*5">
+    <h3>TUBE CURTIN WALL 5*5</h3>
+    <p>CODE : 5960</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture85.jpg" alt="CLOSE FRAME">
+    <h3>CLOSE FRAME</h3>
+    <p>CODE : 1802</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture86.jpg" alt="T-SHUTTER 2000">
+    <h3>T-SHUTTER 2000</h3>
+    <p>CODE : 5536</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture87.jpg" alt="OVAL 10CM">
+    <h3>OVAL 10CM</h3>
+    <p>CODE : 1282</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture88.jpg" alt="TUBE WITH JUMB SINGLE">
+    <h3>TUBE WITH JUMB SINGLE</h3>
+    <p>CODE : 5514</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture89.jpg" alt="TUBE WITH JUMB DOUBLE">
+    <h3>TUBE WITH JUMB DOUBLE</h3>
+    <p>CODE : 5522</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture90.jpg" alt="SILDING PANEL ITLIAN PROFILE">
+    <h3>SILDING PANEL ITLIAN PROFILE</h3>
+    <p>CODE : IT4736</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture91.jpg" alt="SLIDING FRAME ITLIAN PROFILE">
+    <h3>SLIDING FRAME ITLIAN PROFILE</h3>
+    <p>CODE : IT4748</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture92.jpg" alt="CLIPS INTERLOCK ITLIAN PROFILE">
+    <h3>CLIPS INTERLOCK ITLIAN PROFILE</h3>
+    <p>CODE : IT4738</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture93.jpg" alt="DOUBLE PANEL WITHOUT HANDEL">
+    <h3>DOUBLE PANEL WITHOUT HANDEL</h3>
+    <p>CODE : DRDJ3</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture94.jpg" alt="DOUBLE PANEL WITH HANDEL">
+    <h3>DOUBLE PANEL WITH HANDEL</h3>
+    <p>CODE : DRDM3</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture95.jpg" alt="STANLESS PELOW">
+    <h3>STANLESS PELOW</h3>
+    <p>CODE : DS16</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture96.jpg" alt="STANLESS PELOW CLIP 4CM">
+    <h3>STANLESS PELOW CLIP 4CM</h3>
+    <p>CODE : DS17</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture97.jpg" alt="STANLESS TAJ 5CM">
+    <h3>STANLESS TAJ 5CM</h3>
+    <p>CODE : DS18</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture98.jpg" alt="STANLESS TAJ WITH GLASS">
+    <h3>STANLESS TAJ WITH GLASS</h3>
+    <p>CODE : DS57</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture99.jpg" alt="STANLESS PIPE 1.6M">
+    <h3>STANLESS PIPE 1.6M</h3>
+    <p>CODE : DS19</p>
+</div>
+
+
+<div class="product-card">
+    <img src="Picture100.jpg" alt="TUBE 10*10 ROUND">
+    <h3>TUBE 10*10 ROUND</h3>
+    <p>CODE : 11236</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture101.jpg" alt="DOUBLE TO SINGLE CONVERTER 2000">
+    <h3>DOUBLE TO SINGLE CONVERTER 2000</h3>
+    <p>CODE : 4726</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture102.jpg" alt="HAND RAIL WITH GLASS CATCHER">
+    <h3>HAND RAIL WITH GLASS CATCHER</h3>
+    <p>CODE : 1399</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture103.jpg" alt="DOUBLE PANEL NEW">
+    <h3>DOUBLE PANEL NEW</h3>
+    <p>CODE : DRDNEW</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture104.jpg" alt="JUMB 7.5">
+    <h3>JUMB 7.5</h3>
+    <p>CODE : 2033</p>
+</div>
+
+<div class="product-card">
+    <img src="Picture105.jpg" alt="TRACK 7.5">
+    <h3>TRACK 7.5</h3>
+    <p>CODE : 2035</p>
+</div>
+</div>
+<footer>
+        <p>&copy; 2026 HMB ALUMINIUM EXPERT. All Rights Reserved.</p>
+    </footer>
+
+    </div>
+
+</body>
+</html>
